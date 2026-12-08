@@ -1,4 +1,8 @@
+<<<<<<< HEAD
 # gentrack
+=======
+# daily_activities
+>>>>>>> 86e82acb70791a671723b4aeba007392612e2a08
 
 A new Flutter project.
 

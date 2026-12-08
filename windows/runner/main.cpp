@@ -27,7 +27,11 @@ int APIENTRY wWinMain(_In_ HINSTANCE instance, _In_opt_ HINSTANCE prev,
   FlutterWindow window(project);
   Win32Window::Point origin(10, 10);
   Win32Window::Size size(1280, 720);
+<<<<<<< HEAD
   if (!window.Create(L"gentrack", origin, size)) {
+=======
+  if (!window.Create(L"daily_activities", origin, size)) {
+>>>>>>> 86e82acb70791a671723b4aeba007392612e2a08
     return EXIT_FAILURE;
   }
   window.SetQuitOnClose(true);

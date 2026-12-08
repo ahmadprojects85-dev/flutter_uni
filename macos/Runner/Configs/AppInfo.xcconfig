@@ -5,10 +5,17 @@
 // 'flutter create' template.
 
 // The application's name. By default this is also the title of the Flutter window.
+<<<<<<< HEAD
 PRODUCT_NAME = gentrack
 
 // The application's bundle identifier
 PRODUCT_BUNDLE_IDENTIFIER = com.example.gentrack
+=======
+PRODUCT_NAME = daily_activities
+
+// The application's bundle identifier
+PRODUCT_BUNDLE_IDENTIFIER = com.example.dailyActivities
+>>>>>>> 86e82acb70791a671723b4aeba007392612e2a08
 
 // The copyright displayed in application information
 PRODUCT_COPYRIGHT = Copyright © 2026 com.example. All rights reserved.

@@ -1,11 +1,10 @@
 import 'package:flutter/material.dart';
-import 'package:gentrack/models/payment.dart';
-import 'package:gentrack/screens/categories_screen.dart';
-import 'package:gentrack/screens/payment_details_screen.dart';
-import 'package:gentrack/widgets/category_chips.dart';
-import 'package:gentrack/widgets/payment_list.dart';
-import 'package:gentrack/widgets/summary_card.dart';
-
+import '../models/payment.dart';
+import '../widgets/category_chips.dart';
+import '../widgets/payment_list.dart';
+import '../widgets/summary_card.dart';
+import 'payment_details_screen.dart';
+import 'categories_screen.dart';
 
 class HomeScreen extends StatefulWidget {
   final bool isDark;

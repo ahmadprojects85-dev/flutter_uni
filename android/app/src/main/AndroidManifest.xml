@@ -1,6 +1,10 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
     <application
+<<<<<<< HEAD
         android:label="gentrack"
+=======
+        android:label="daily_activities"
+>>>>>>> 86e82acb70791a671723b4aeba007392612e2a08
         android:name="${applicationName}"
         android:icon="@mipmap/ic_launcher">
         <activity

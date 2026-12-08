@@ -1,6 +1,11 @@
 {
+<<<<<<< HEAD
     "name": "gentrack",
     "short_name": "gentrack",
+=======
+    "name": "daily_activities",
+    "short_name": "daily_activities",
+>>>>>>> 86e82acb70791a671723b4aeba007392612e2a08
     "start_url": ".",
     "display": "standalone",
     "background_color": "#0175C2",
